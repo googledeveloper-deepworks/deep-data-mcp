@@ -1,0 +1,44 @@
+{
+  "name": "@wearedeepworks/deep-data-mcp",
+  "version": "1.0.0",
+  "description": "Stdio bridge to the remote DEEP Data MCP server: live weather, storms, FX, oil and food alerts, World Bank and Caribbean open data with citations.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "deep-data-mcp": "bin/deep-data-mcp.js"
+  },
+  "files": [
+    "bin",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/googledeveloper-deepworks/deep-data-mcp.git"
+  },
+  "homepage": "https://data.wearedeepworks.com/mcp-server",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "deep-data",
+    "weather",
+    "hurricanes",
+    "storms",
+    "exchange-rates",
+    "commodities",
+    "world-bank",
+    "caribbean",
+    "open-data"
+  ],
+  "scripts": {
+    "start": "node bin/deep-data-mcp.js",
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

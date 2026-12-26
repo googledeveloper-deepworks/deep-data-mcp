@@ -1,0 +1,51 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.wearedeepworks/deep-data",
+  "title": "DEEP Data — Weather, Storms, FX, Commodity & Caribbean Open-Data MCP",
+  "description": "Live weather, storms, FX, oil & food alerts, World Bank & Caribbean open data with citations.",
+  "version": "1.0.0",
+  "websiteUrl": "https://data.wearedeepworks.com/mcp-server",
+  "repository": {
+    "url": "https://github.com/googledeveloper-deepworks/deep-data-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://data.wearedeepworks.com/brand/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    },
+    {
+      "src": "https://data.wearedeepworks.com/brand/icon.webp",
+      "mimeType": "image/webp",
+      "sizes": ["1024x1024"]
+    },
+    {
+      "src": "https://data.wearedeepworks.com/brand/icon.jpg",
+      "mimeType": "image/jpeg",
+      "sizes": ["1024x1024"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://data.wearedeepworks.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Free anonymous access is rate-limited; pass Bearer dd_live_... from https://data.wearedeepworks.com/signup for higher limits.",
+          "isRequired": false,
+          "isSecret": true,
+          "value": "Bearer {deep_data_key}",
+          "variables": {
+            "deep_data_key": {
+              "description": "Optional DEEP Data dashboard API key, starting with dd_live_. Leave empty for free anonymous access.",
+              "isRequired": false,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
