@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Endpoint](https://img.shields.io/badge/endpoint-data.wearedeepworks.com%2Fmcp-2B6CB0)](https://data.wearedeepworks.com/mcp-server)
 [![No API key required](https://img.shields.io/badge/auth-no%20API%20key%20required-success)](https://data.wearedeepworks.com/mcp-server)
+[![DEEP Data — Weather, Storms, FX, Commodity & Caribbean Open-Data MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.wearedeepworks/deep-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.wearedeepworks/deep-data)
 
 **DEEP Data** is a remote [Model Context Protocol](https://modelcontextprotocol.io) server from DEEP Works. It gives AI assistants live, structured, **cited** open data: weather, Atlantic storms and hurricanes, earthquakes, exchange rates, freight corridors, World Bank indicators, Saint Vincent and the Grenadines grocery prices and Gazette search, and global oil and food-commodity market alerts. Every data response carries its source URL, fetch time, licence, and attribution, so agents can quote numbers instead of guessing them.
 
