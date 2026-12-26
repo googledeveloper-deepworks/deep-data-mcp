@@ -156,6 +156,7 @@ DEEP_DATA_API_KEY=dd_live_YOUR_KEY npx -y github:googledeveloper-deepworks/deep-
 - MCP setup page: [https://data.wearedeepworks.com/mcp-server](https://data.wearedeepworks.com/mcp-server)
 - API docs: [https://data.wearedeepworks.com/docs](https://data.wearedeepworks.com/docs)
 - llms.txt: [https://data.wearedeepworks.com/llms.txt](https://data.wearedeepworks.com/llms.txt)
+- Glama connector listing: [https://glama.ai/mcp/connectors/com.wearedeepworks/deep-data](https://glama.ai/mcp/connectors/com.wearedeepworks/deep-data)
 
 Data is informational only and is not financial, legal, or safety advice. DEEP Data is a DEEP Works product.
 
