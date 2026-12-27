@@ -18,6 +18,19 @@
 
 This repository contains the public client documentation, the registry metadata (`server.json`), and a tiny zero-dependency stdio bridge. The hosted server itself runs at the endpoint above.
 
+## Instant API Credits & Plans (No Subscription Required)
+
+Need higher throughput than the free anonymous tier (30 req/hr)? Top up one-time API credits or start a monthly plan in one click — **use promo code `NEWYEAR2027` at checkout for 25% off** (valid through January 3, 2027):
+
+| Plan / Pack | Price | Checkout |
+| --- | --- | --- |
+| **150-call top-up** *(one-time, no subscription)* | **$1.00** | [Buy 150 calls ($1) →](https://buy.stripe.com/9B63cp2t71UtdiXdLd1440o) |
+| **500-call pack** *(one-time, no subscription)* | **$3.00** | [Buy 500 calls ($3) →](https://buy.stripe.com/9B628ld7L0Qp7YD22v1440n) |
+| **Starter** *(monthly API plan)* | **$9.99/mo** | [Subscribe Starter ($9.99/mo) →](https://buy.stripe.com/6oU00dc3Hcz75Qv4aD1440h) |
+| **Pro** *(monthly API plan)* | **$16.00/mo** | [Subscribe Pro ($16/mo) →](https://buy.stripe.com/aFa4gt3xbcz7a6L5eH1440j) |
+
+Full plan comparison and Stripe MPP / x402 pay-per-call details: [data.wearedeepworks.com/pricing](https://data.wearedeepworks.com/pricing).
+
 ## Quickstart (no key)
 
 ```bash
