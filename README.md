@@ -3,6 +3,7 @@
 # DEEP Data MCP server
 
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.wearedeepworks%2Fdeep--data-0B6E6A)](https://registry.modelcontextprotocol.io/v0/servers/com.wearedeepworks%2Fdeep-data/versions/latest)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/googledeveloper-deepworks/deep-data-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Endpoint](https://img.shields.io/badge/endpoint-data.wearedeepworks.com%2Fmcp-2B6CB0)](https://data.wearedeepworks.com/mcp-server)
 [![No API key required](https://img.shields.io/badge/auth-no%20API%20key%20required-success)](https://data.wearedeepworks.com/mcp-server)
